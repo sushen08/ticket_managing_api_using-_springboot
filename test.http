@@ -1,0 +1,8 @@
+POST http://localhost:8080/tickets
+Content-Type: application/json
+
+{
+  "title": "Login Issue",
+  "description": "User cannot login",
+  "status": "OPEN"
+}

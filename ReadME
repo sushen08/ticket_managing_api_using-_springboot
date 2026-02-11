@@ -1,0 +1,33 @@
+# Ticket Management API (Spring Boot)
+
+A RESTful Ticket Management System built using Spring Boot, JPA, and MySQL.
+
+## Features
+- Create Ticket
+- View All Tickets
+- Update Ticket Status
+- Delete Ticket
+- Layered Architecture (Controller, Service, Repository)
+- MySQL Integration
+- JPA/Hibernate
+
+## Tech Stack
+- Java 17
+- Spring Boot
+- Spring Data JPA
+- MySQL
+- Maven
+
+## API Endpoints
+
+GET /tickets  
+POST /tickets  
+PUT /tickets/{id}?status=VALUE  
+DELETE /tickets/{id}
+
+## How to Run
+
+1. Clone repository
+2. Configure application.properties
+3. Run TicketapiApplication.java
+4. Access API at: http://localhost:8080/tickets
